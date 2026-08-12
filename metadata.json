@@ -1,0 +1,6 @@
+{
+  "name": "Grupo Zavala SAC",
+  "description": "Plataforma de distribución industrial y soluciones de limpieza profesional de Grupo Zavala SAC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
